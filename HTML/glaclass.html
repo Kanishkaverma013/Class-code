@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLA class</title>
+</head>
+    <style>
+        .block {
+            display: block;
+            background-color: rgb(147, 237, 237);
+            padding: 10px;
+        }
+        .inline {
+            display: inline;
+            background-color: pink;
+        }
+        .inline-block {
+            display: inline-block;
+            width: 100px;
+            height: 50px;
+            background-color: orange;
+            margin: 5px;
+        }
+        .hidden {
+            display: none;
+            background-color: red;
+            height: 20px;
+            width: 20px;
+        }
+        .flex {
+            display: flex;
+            background-color: lightblue;
+            
+        }
+        .flex div {
+            background-color: rgb(7, 7, 158);
+            color: beige;
+            margin: 2px;
+            padding: 20px;
+        }
+        .grid {
+            display: grid;
+            gap: 5px;
+            background-color: beige;
+        }
+        .grid div {
+            background-color: lightcoral;
+            padding: 20px;
+        } 
+        .inline div {
+            background-color: bisque;
+            display: inline;
+        }
+        .justify {
+            display: flex;
+            justify-content:space-evenly;
+        }
+        .child {
+            background-color: pink;
+            padding: 20px;
+            border: 1px solid black;
+        }
+    </style>
+<body>
+    <!--<p class="block">I am a BLOCK</p>
+    <p class="block">I am another BLOCK</p>-->
+    <!--<div class="inline">INLINE 1</div>
+    <div class="inline">INLINE 2</div>-->
+    <!--<div class="inline-block">BLOCK A</div>
+    <div class="inline-block">BLOCK B</div>
+    <div class="inline-block">BLOCK C</div>
+    <div class="inline-block">BLOCK D</div>-->
+
+    <!--<p class="hidden">This is Hidden</p>
+    <p>This is Visible</p>-->
+    <!--<div class="flex">
+        <div>ONE</div>
+        <div>TWO</div>
+        <div>THREE</div>
+        <div>FOUR</div>
+        <div>FIVE</div>
+        <div>SIX</div>
+    </div>-->
+    <!--<div class="grid">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>-->
+    <div class="justify">
+        <div class="child">Hello world 1</div>
+        <div class="child">Hello world 2</div>
+        <div class="child">Hello world 3</div>
+    </div>
+</body>
+</html>

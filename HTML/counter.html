@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+</head>
+<style>
+    body {
+        counter-reset: section;
+    }
+    p::before {
+        counter-increment: para;
+        content: "Para " counter(para) ": ";
+        font-weight: bold;
+    }
+    h2 {
+        counter-reset: subsection;
+    }
+    h2::before {
+        counter-increment: section;
+        content: counter(section) ". ";
+        font-weight: bold;
+    }
+    h3::before {
+        counter-increment: subsection;
+        content: counter(section) "." counter(subsection) " ";
+        font-weight: bold;
+    }
+</style>
+<body>
+    <!--<h3>Paragraphs</h3>
+    <p>Paragraph 1</p>
+    <p>Paragraph 2</p>
+    <p>Paragraph 3</p>-->
+    <h2>Introduction</h2>
+    <h3>Background</h3>
+    <h3>Objective</h3>
+
+    <h2>Methodology</h2>
+    <h3>Data Collection</h3>
+    <h3>Analysis</h3>
+</body>
+</html>

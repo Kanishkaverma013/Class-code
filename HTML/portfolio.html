@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porfolio</title>
+</head>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        background-color: azure;
+    }
+    header {
+        text-align: center;
+        padding: 1em;
+        background-color:rgb(58, 116, 118);
+    }
+    header nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: space-between;
+    }
+    header nav ul li {
+        margin-right: 20px;
+    }
+    header nav a {
+        text-decoration: none;
+        color: aliceblue;
+        padding: 10px;
+    }
+    .sec1 {
+        background-color: rgb(174, 249, 224);
+        padding: 3em;
+        text-align: center;
+    }
+    .sec2 {
+        background-color:rgb(195, 120, 133);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .feature {
+        margin: 20px;
+        padding: 20px;
+        background-color:rgb(229, 242, 253);
+        border: 1px solid maroon;
+        box-shadow: 2px 4px 2px whitesmoke;
+        display: inline-block;
+        width: 300px;
+        border-radius: 15px;
+    }
+    footer {
+        background-color: lightblue;
+        text-align: center;
+    }
+    @media only screen and(max-width: 780px){
+        .feature{
+            width: calc(50% - 40px);
+        }
+    }
+    h1 {
+        font-size: 30px;
+    }
+    
+</style>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="sec1">
+            <h1>Welcome to my Page</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima dicta nihil necessitatibus repellat impedit culpa accusantium id tempora odio! Fugit explicabo adipisci ipsam debitis ab! Et quibusdam doloribus, blanditiis fugit magni ipsa officia dolorum amet ea fuga aliquid similique. Mollitia cupiditate unde, nam iure veniam tempore laudantium molestias saepe minima?</p>
+        </section>
+        <section class="sec2">
+            <div class="feature">
+                <h2>Feature-1</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est quia qui velit commodi impedit blanditiis nulla necessitatibus vitae laboriosam enim labore quo voluptas fugiat ea perferendis, cupiditate similique in, assumenda suscipit. Perspiciatis placeat minus molestias molestiae! Accusantium hic, harum cum suscipit doloremque dolores aliquid cumque repellat dolor, assumenda tenetur tempore.</p>
+            </div>
+            <div class="feature">
+                <h2>Feature-2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam libero, voluptas tempore perferendis sint dolore est unde autem natus cumque quo sequi excepturi minima aut quasi animi soluta iusto quia, modi ipsum repellat ut. Voluptatem, quisquam. Quos perferendis, hic dignissimos tempora, explicabo aliquam deserunt sapiente, tempore reiciendis necessitatibus suscipit facere!</p>
+            </div>
+            <div class="feature">
+                <h2>Feature-3</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto sint repudiandae veritatis aliquam, doloribus laudantium cumque earum pariatur sapiente tempore tempora explicabo perferendis repellat vero perspiciatis ducimus? Autem quidem omnis, nemo tempora qui iure similique repellendus dolorum mollitia, error fugit, reprehenderit incidunt ratione sequi illum repellat eum cum itaque nesciunt!</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        GLA &copyright reserve2025
+    </footer>
+</body>
+</html>
